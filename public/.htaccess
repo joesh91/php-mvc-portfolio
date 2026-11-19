@@ -1,0 +1,23 @@
+
+# Disable automatic directory listings
+Options -Indexes
+
+# Prevent access to hidden files
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Prevent access to sensitive files
+<FilesMatch "(^\.env|\.ini$|\.log$|\.sql$|\.bak$|\.old$)">
+    Require all denied
+</FilesMatch>
+
+# Enable URL rewriting
+RewriteEngine On
+
+# Allow existing files and directories to be served directly
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Send all other requests to the front controller
+RewriteRule ^ index.php [QSA,L]

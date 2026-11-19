@@ -1,0 +1,32 @@
+# Environment secrets
+.env
+.env.*
+
+# Allow the example environment file
+!.env.example
+
+# Logs
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+
+# Dependencies
+/vendor/
+
+# Uploaded project files
+/public/uploads/projects/*
+!/public/uploads/projects/.htaccess
+!/public/uploads/projects/.gitkeep

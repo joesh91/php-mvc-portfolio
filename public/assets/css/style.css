@@ -1,0 +1,618 @@
+/* ========================================
+   1. GLOBAL SETTINGS
+======================================== */
+
+:root {
+    --background: #0b1120;
+    --background-light: #111b2e;
+    --card-background: #152238;
+    --text-primary: #f1f5f9;
+    --text-secondary: #a8b4c7;
+    --accent: #38bdf8;
+    --accent-dark: #0284c7;
+    --border-color: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    margin: 0;
+    padding-top: 70px;
+    background: var(--background);
+    color: var(--text-primary);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ========================================
+   2. NAVIGATION
+======================================== */
+
+.navbar {
+    background: rgba(11, 17, 32, 0.96);
+    border-bottom: 1px solid var(--border-color);
+    backdrop-filter: blur(12px);
+    min-height: 70px;
+}
+
+.navbar-brand {
+    color: var(--text-primary);
+    font-size: 1.5rem;
+}
+
+.brand-dot {
+    color: var(--accent);
+}
+
+.navbar .nav-link {
+    color: var(--text-secondary);
+    margin-left: 12px;
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+    color: var(--accent);
+}
+
+
+/* ========================================
+   3. HERO SECTION
+======================================== */
+
+.hero-section {
+    background:
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(2, 132, 199, 0.18),
+            transparent 35%
+        ),
+        var(--background);
+}
+
+.hero-label,
+.section-label {
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.text-accent {
+    color: var(--accent);
+}
+
+.hero-description {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 620px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-primary-custom,
+.btn-outline-custom {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-primary-custom {
+    background: var(--accent-dark);
+    color: white;
+    border: 1px solid var(--accent-dark);
+}
+
+.btn-primary-custom:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #07111f;
+    transform: translateY(-2px);
+}
+
+.btn-outline-custom {
+    border: 1px solid var(--accent);
+    color: var(--accent);
+}
+
+.btn-outline-custom:hover {
+    background: var(--accent);
+    color: #07111f;
+}
+
+
+/* ========================================
+   4. HERO CARD
+======================================== */
+
+.hero-card {
+    background: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    padding: 35px;
+    max-width: 430px;
+    margin: auto;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.hero-card-icon {
+    color: var(--accent);
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.hero-card p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.code-decoration {
+    background: #0b1120;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 25px;
+    color: var(--text-primary);
+    line-height: 2;
+    font-family: Consolas, monospace;
+}
+
+.code-decoration span {
+    color: var(--accent);
+}
+
+
+/* ========================================
+   5. GENERAL SECTIONS
+======================================== */
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading h2,
+.contact-section h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 750;
+}
+
+.section-description {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.9;
+    max-width: 800px;
+}
+
+
+/* ========================================
+   6. SKILLS
+======================================== */
+
+.skills-section {
+    background: var(--background-light);
+}
+
+.skill-card {
+    height: 100%;
+    padding: 30px 25px;
+    background: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.skill-card h4 {
+    color: var(--accent);
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: var(--text-secondary);
+    margin-bottom: 0;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   7. PROJECTS
+======================================== */
+
+.project-card {
+    height: 100%;
+    overflow: hidden;
+    background: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-placeholder {
+    min-height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #12304b, #164e63);
+    color: var(--accent);
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.project-card-body {
+    padding: 25px;
+}
+
+.project-category {
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.project-card h4 {
+    margin: 12px 0;
+}
+
+.project-card p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.project-tech {
+    color: var(--accent);
+    font-size: 0.85rem;
+}
+
+.projects-note {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin-top: 25px;
+}
+
+
+/* ========================================
+   8. CONTACT
+======================================== */
+
+.contact-section {
+    background: var(--background-light);
+}
+
+.contact-section h2 {
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+.contact-section .section-description {
+    margin-bottom: 30px;
+}
+
+
+/* ========================================
+   9. FOOTER
+======================================== */
+
+.site-footer {
+    padding: 30px 0;
+    background: var(--background);
+    border-top: 1px solid var(--border-color);
+}
+
+.site-footer p {
+    color: var(--text-secondary);
+}
+
+.footer-small {
+    font-size: 0.8rem;
+}
+
+
+/* ========================================
+   10. ACCESSIBILITY AND RESPONSIVENESS
+======================================== */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        padding: 15px 0;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .hero-section .min-vh-100 {
+        min-height: auto !important;
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-card {
+        padding: 25px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+
+/* ========================================
+   11. INNER PAGE HERO
+======================================== */
+
+.inner-page-hero {
+    padding: 110px 0 80px;
+    background:
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(2, 132, 199, 0.18),
+            transparent 35%
+        ),
+        var(--background);
+}
+
+.inner-page-hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.inner-page-description {
+    max-width: 650px;
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   12. ABOUT INFORMATION CARD
+======================================== */
+
+.content-heading {
+    font-size: 2rem;
+    font-weight: 750;
+    margin-bottom: 25px;
+}
+
+.info-card {
+    padding: 30px;
+    background: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.info-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-item span {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.info-item strong {
+    color: var(--accent);
+}
+
+
+/* ========================================
+   13. DETAILED SKILL CARDS
+======================================== */
+
+.skill-detail-card {
+    height: 100%;
+    padding: 30px;
+    background: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.skill-detail-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.skill-number {
+    color: var(--accent);
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.skill-detail-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 15px;
+}
+
+.skill-detail-card p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.project-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-link {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.project-link:hover {
+    color: white;
+}
+
+
+/* Admin form styling */
+
+.form-label {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.form-control {
+    background: #0b1120;
+    color: white;
+    border: 1px solid var(--border-color);
+    padding: 12px;
+}
+
+.form-control:focus {
+    background: #0b1120;
+    color: white;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.15);
+}
+
+.form-control::placeholder {
+    color: var(--text-secondary);
+}
+
+
+/* Admin message content */
+.message-content {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    max-width: 100%;
+}
+
+
+
+/* ========================================
+   14. FINAL FORM AND ACCESSIBILITY POLISH
+======================================== */
+
+/* Consistent styling for Bootstrap select fields */
+.form-select {
+    background-color: #0b1120;
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    padding: 12px;
+}
+
+.form-select:focus {
+    background-color: #0b1120;
+    color: var(--text-primary);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.15);
+}
+
+/* Keyboard accessibility for form controls */
+.form-control:focus-visible,
+.form-select:focus-visible,
+.btn:focus-visible,
+.navbar-toggler:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* Better text wrapping */
+p,
+.project-card h4,
+.skill-card h4,
+.skill-detail-card h3 {
+    overflow-wrap: break-word;
+}
+
+/* Disabled form fields */
+.form-control:disabled,
+.form-select:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}

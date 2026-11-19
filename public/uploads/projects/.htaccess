@@ -1,0 +1,11 @@
+# Disable directory listings
+Options -Indexes
+
+# Deny access to executable and script files
+<FilesMatch "(?i)\.(php[0-9]*|phtml|phar|cgi|pl|py|sh)$">
+    Require all denied
+</FilesMatch>
+
+# Remove PHP handlers and MIME types
+RemoveHandler .php .php3 .php4 .php5 .php7 .php8 .phtml .phar
+RemoveType .php .php3 .php4 .php5 .php7 .php8 .phtml .phar
